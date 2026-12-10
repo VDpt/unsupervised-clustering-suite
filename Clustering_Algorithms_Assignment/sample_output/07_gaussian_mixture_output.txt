@@ -1,0 +1,5 @@
+Gaussian Mixture Model
+Number of components: 3
+BIC: 2678.17
+AIC: 2615.21
+Mean membership confidence: 0.994

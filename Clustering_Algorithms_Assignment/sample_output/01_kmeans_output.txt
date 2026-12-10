@@ -1,0 +1,8 @@
+K-Means
+Number of clusters: 3
+Cluster centers:
+ [[-2.60222391  9.03624887]
+ [-6.88281064 -6.95801551]
+ [ 4.72029724  2.00123813]]
+Inertia (within-cluster squared distance): 318.858
+Silhouette score: 0.886

@@ -1,0 +1,8 @@
+1. K-Means
+2. K-Medoids (PAM)
+3. Agglomerative Hierarchical Clustering
+4. Divisive Hierarchical Clustering (DIANA-style)
+5. DBSCAN
+6. HDBSCAN
+7. Gaussian Mixture Model (GMM)
+8. Spectral Clustering

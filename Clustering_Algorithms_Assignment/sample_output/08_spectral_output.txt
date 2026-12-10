@@ -1,0 +1,3 @@
+Spectral Clustering
+Number of clusters: 2
+Silhouette score: 0.328

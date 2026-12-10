@@ -1,0 +1,6 @@
+K-Medoids (PAM)
+Medoid coordinates:
+ [[-8.4860764   5.52271238]
+ [-1.75278771  4.67902561]
+ [ 9.46058101  0.63427287]]
+Silhouette score: 0.785
